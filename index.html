@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🌤️ Weather</h1>
+        
+        <div class="search-box">
+            <input 
+                type="text" 
+                id="cityInput" 
+                placeholder="Enter city name... (e.g., London)"
+            >
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <div id="error" class="error hidden"></div>
+        <div id="loading" class="loading hidden">Loading...</div>
+
+        <div id="weatherInfo" class="weather-info hidden">
+            <h2 id="cityName">--</h2>
+            <div class="temp-display">
+                <span id="temperature">--</span>°C
+            </div>
+            <p id="description">--</p>
+            
+            <div class="details">
+                <div class="detail">
+                    <span>💧 Humidity</span>
+                    <span id="humidity">--%</span>
+                </div>
+                <div class="detail">
+                    <span>💨 Wind</span>
+                    <span id="wind">-- m/s</span>
+                </div>
+                <div class="detail">
+                    <span>⏱️ Pressure</span>
+                    <span id="pressure">-- hPa</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="tips">
+            <p>💡 Try: London, Paris, Tokyo, New York, Sydney</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
